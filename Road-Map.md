@@ -3,18 +3,17 @@ Version 1.0 will allow users to browse through the results of searches. Each res
 
 ## FMA and FWA
 Allow Users to:
+* create advanced searches 
+* Display results from FRMS
+* Display Shopping List
+* Local Cache 
 * Create account: Login with email, facebook, or Google
 * Edit MealReqs Settings
-* Search for recipes (Mismatches fitlered out)
 * Manually enter recipes
 
 ## FRMS
-Allows Admins to 
-* Grant admin status to other users
-
-Performs backend logic for:
-* Storing and serving user account information
-* Store manually entered recipes
+* Filters recipe results based on supplied filters
+* Generate Shopping list
 
 #2.0.0 - Add Recipe Seeking Micro services
 
