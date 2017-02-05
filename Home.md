@@ -5,4 +5,4 @@ Sometimes cooking is a pain just because you don't know what to make or don't ha
 
 ##Deliverables
 1. [[Team Members and Organization Chart]]
-2. [[Project Requirements Document]]
+2. [[Project Requirements]]
