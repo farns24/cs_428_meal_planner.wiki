@@ -2,19 +2,17 @@
 
 ## Food Forecast
 
-Matt Manhardt, Mike Farnsworth, Chris Fortuna,
-
-Raul Rodriguez, Daniel Rodriguez, Kyle Cornelison
+Matt Manhardt, Mike Farnsworth, Chris Fortuna, Raul Rodriguez, Daniel Rodriguez, Kyle Cornelison
 
 ## Project Requirements
 
-	Food Forecast is an application that aids in the process of planning meals. It will allow users to search a vast database of recipes using filters to find exactly what they are looking for. They will be able to see the required ingredients, equipment, and the directions to make the meal. Food Forecast will also include an automatic meal planning feature that uses the user’s defined preferences to recommend meals. After selecting meals from the search or using the recommended meals from the program, the program will compile a combined grocery shopping list for the user. The user will be able to add reviews and upload pictures of the meals they make which will be visible to other users looking at the recipe. Users will also be able to save recipes to their account for easy access later. The application will be available on Android, iOS and as a web application viewable in-browser. 
+Food Forecast is an application that aids in the process of planning meals. It will allow users to search a vast database of recipes using filters to find exactly what they are looking for. They will be able to see the required ingredients, equipment, and the directions to make the meal. Food Forecast will also include an automatic meal planning feature that uses the user’s defined preferences to recommend meals. After selecting meals from the search or using the recommended meals from the program, the program will compile a combined grocery shopping list for the user. The user will be able to add reviews and upload pictures of the meals they make which will be visible to other users looking at the recipe. Users will also be able to save recipes to their account for easy access later. The application will be available on Android, iOS and as a web application viewable in-browser. 
 
 ## User Requirements
 
 ### Filtered Search for Recipes
 
-	Users can search through our recipe database using many different filters. They can search for recipes including certain ingredients, excluding certain ingredients, using certain equipment and the estimated preparation time. By using any of these filters or combinations of any of the filters, users can find recipes that fit exactly to what they are looking for. Users are not required to have an account to use our search feature.
+Users can search through our recipe database using many different filters. They can search for recipes including certain ingredients, excluding certain ingredients, using certain equipment and the estimated preparation time. By using any of these filters or combinations of any of the filters, users can find recipes that fit exactly to what they are looking for. Users are not required to have an account to use our search feature.
 
 ### Save User Preferences to Account
 
