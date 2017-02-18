@@ -23,9 +23,9 @@ User will be able to save their preferences of ingredients to their account. The
 ### U2 - Save Recipes to User Account
 When the user finds recipes that they are interested in, they have the option to save the recipe to their account. The user can view a list of all saved recipes so that they can easily find them again. 
 
-**U2.1 Save Recipe** - User can save recipes which are then added to the user account.
+**U2.1 Save Recipe** - User can save recipes which are then added to the user's account.
 
-**U2.2 Saved Recipe List** - Display a list of recipes saved to account.
+**U2.2 Saved Recipe List** - Display a list of recipes saved to the user's account.
 
 ### U3 - Other User Settings
 The user will be able to manage settings for their account. Basic settings available are choosing how many meals they would like to cook per day, how many people they usually cook for and how often they prefer to go grocery shopping. Other settings are TBD.
