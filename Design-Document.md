@@ -22,4 +22,4 @@ Food Forecast is aimed at simplifying and streamlining meal planning. People wan
 
 # Back End Design
 
-[[Google Doc]](https://docs.google.com/document/d/1Po5tIoOLTviugOPahEv0SG0WsAYEQl801WK7Cg4BPkU/edit?usp=sharing)
+[Google Doc](https://docs.google.com/document/d/1Po5tIoOLTviugOPahEv0SG0WsAYEQl801WK7Cg4BPkU/edit?usp=sharing)
