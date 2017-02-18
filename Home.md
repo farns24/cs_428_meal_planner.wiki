@@ -7,3 +7,4 @@ Sometimes cooking is a pain just because you don't know what to make or don't ha
 1. [[Team Members and Organization Chart]]
 2. [[Project Requirements]]
 3. [[Gantt and PERT Charts]]
+4. [[Design Document]]
