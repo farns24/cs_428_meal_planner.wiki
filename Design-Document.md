@@ -2,9 +2,7 @@ Product Design
 
 # Food Forecast
 
-Matt Manhardt, Mike Farnsworth, Chris Fortuna,
-
-Raul Rodriguez, Daniel Rodriguez, Kyle Cornelison
+Matt Manhardt, Mike Farnsworth, Chris Fortuna, Raul Rodriguez, Daniel Rodriguez, Kyle Cornelison
 
 # Purpose of Document
 
