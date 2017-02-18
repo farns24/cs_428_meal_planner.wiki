@@ -43,14 +43,14 @@ The user has the ability to add recipes of their own. Uploaded recipes can be pr
 
 **U4.2 Privacy** - User can choose to make uploaded recipes public or private. In order to make the recipe public, the user must also upload a photo of the prepared meal. 
 
-## S Search
+## S - Search
 Allowing users to easily search our database and view the recipes
 ### Filtered Search for Recipes
 Users can search through our recipe database using many different filters. They can search for recipes including certain ingredients, excluding certain ingredients, using certain equipment and the estimated preparation time. By using any of these filters or combinations of any of the filters, users can find recipes that fit exactly to what they are looking for. Users are not required to have an account to use our search feature.
 ### Add Reviews to Recipes
 Users can add reviews to recipes they find. They can make comments about the difficulty of preparing the meal, suggestions on how to prepare the meal, overall quality of the meal or anything else that they might find useful. Users can also upload photos of the meal that they prepared.
 
-## P Planning
+## P - Planning
 ### Meal Planning Calendar
 The application has a calendar that can be used to organize and plan out meals. There are spaces on each day for the three main meals, breakfast, lunch and dinner. The user can save meals to specific days. This calendar is saved to the user’s account.
 
@@ -58,6 +58,6 @@ The application has a calendar that can be used to organize and plan out meals. 
 The application can generate a grocery shopping list for the user. This can be done by the user individually adding meals to their cart, or by the user selecting a certain period of time from their calendar. The application will generate a combined shopping list by adding the amounts of any shared ingredients among the selected meals. This shopping list will also be saved to the user’s account so that it can be accessed across different devices. Once the user has done their shopping or is otherwise done with the list, they can mark it as done and it will be removed from their account.
 
 
-## Automatic Recommendation System
+## A - Automatic Recommendation System
 ### Recommend Meals to User
 The application will use the user preferences as defined above in combination with other user settings to automatically plan meals for the user. The user will have the option of accepting or rejecting each proposed meal and be able to rearrange the schedule of the meals as they see fit. The user will be able to view recommendations from the automatic meal planner up to four weeks in the future. Users are able to change how frequently meals repeat. 
