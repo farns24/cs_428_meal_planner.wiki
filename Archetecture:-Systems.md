@@ -7,9 +7,6 @@ Responsible for serving content to the browser and API endpoints.
 # Android App
 Android Mobile Front end
 
-# IOS App
-Ios Mobile Front end
-
 # Authentication Server
 Responsible for performing oath authentication.
 
@@ -20,5 +17,5 @@ Performs Business Logic for app
 Responsible for storing model.
 
 # External API
-## http://api2.bigoven.com/
+## http://food2Fork
 ## Google and Facebook login api
