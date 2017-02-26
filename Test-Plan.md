@@ -1,1 +1,1 @@
-[Test Plan](https://docs.google.com/document/d/1tceo6MoE99h9t-ooGiL9wiYFCi3gIK5qlN8RZkP0Ju0/edit?usp=drive_web)
+[Test Plan](https://docs.google.com/document/d/1tceo6MoE99h9t-ooGiL9wiYFCi3gIK5qlN8RZkP0Ju0/edit?usp=sharing)
