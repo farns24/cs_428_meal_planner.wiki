@@ -1,1 +1,1 @@
-Wireframe: https://foodforecast.mybalsamiq.com/projects/webapp/grid
+Wireframes: https://ff2.mybalsamiq.com/projects
