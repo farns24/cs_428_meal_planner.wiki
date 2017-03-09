@@ -9,43 +9,51 @@ Requirements are as follows, with requirements beyond the Minimum Viable Product
 ## U - User Account
 Features to register for and modify accounts with Food Forecast. Accounts allow the full feature set of Food Forecast due to the ability to save user settings and data.
 
-### U1 - User Preferences
+
+### U1 - User Actions
+**U1.1 Register Account** - Allows users to create an account.
+
+**U1.2 Sign In** - Allows users to sign in to the service and begin a session.
+
+**U1.3 Log Out** - Allows users to end their current session.
+
+### U2 - User Preferences
 User will be able to save their preferences of ingredients to their account. The preferences that the user can save are allergy information or ingredients that they do not generally eat and the equipment that they own. This will help save the user time as they do not need to re-enter these preferences that are not likely to change frequently every time that they use the application. 
 
-**U1.1 Preferred Ingredients** - Allows users to select ingredients that they like. Possible selections are populated based on all of the ingredients found in any recipe in the recipe database.
+**U2.1 Preferred Ingredients** - Allows users to select ingredients that they like. Possible selections are populated based on all of the ingredients found in any recipe in the recipe database.
 
-**U1.2 Disliked Ingredients** - Allows users to select ingredients that they dislike. Possible selections are populated based on all of the ingredients found in any recipe in the recipe database.
+**U2.2 Disliked Ingredients** - Allows users to select ingredients that they dislike. Possible selections are populated based on all of the ingredients found in any recipe in the recipe database.
 
-**U1.3 Equipment** - Allows users to select the equipment that they are able to use for cooking. Possible selections are populated based on all of the equipment required for any recipe in the recipe database.
+**U2.3 Equipment** - Allows users to select the equipment that they are able to use for cooking. Possible selections are populated based on all of the equipment required for any recipe in the recipe database.
 
-_**U1.4 Allergies**_ - Allows users to select ingredients that they are allergic to. This setting will hide recipes that they cannot eat. Possible selections are populated based on all of the ingredients found in any recipe in the recipe database.
+_**U2.4 Allergies**_ - Allows users to select ingredients that they are allergic to. This setting will hide recipes that they cannot eat. Possible selections are populated based on all of the ingredients found in any recipe in the recipe database.
 
-### U2 - Save Recipes to User Account
+### U3 - Save Recipes to User Account
 When the user finds recipes that they are interested in, they have the option to save the recipe to their account. The user can view a list of all saved recipes so that they can easily find them again. 
 
-**U2.1 Save Recipe** - User can save recipes which are then added to the user's account.
+**U3.1 Save Recipe** - User can save recipes which are then added to the user's account.
 
-**U2.2 Saved Recipe List** - Display a list of recipes saved to the user's account.
+**U3.2 Saved Recipe List** - Display a list of recipes saved to the user's account.
 
-_**U2.3 Try Later List**_ - Allows users to add recipes they have not yet tried so that they are easy to find later and do not get forgotten.
+_**U3.3 Try Later List**_ - Allows users to add recipes they have not yet tried so that they are easy to find later and do not get forgotten.
 
-### U3 - Other User Settings
+### U4 - Other User Settings
 The user will be able to manage settings for their account. Basic settings available are choosing how many meals they would like to cook per day, how many people they usually cook for and how often they prefer to go grocery shopping. Other settings are TBD.
 
-**U3.1 Meals Each Day** - User can choose for which meals they would like to have recommendations on each day. Options are breakfast, lunch and dinner.
+**U4.1 Meals Each Day** - User can choose for which meals they would like to have recommendations on each day. Options are breakfast, lunch and dinner.
 
-**U3.2 Target Serving Number** - User has option to set the default number of people they cook for. This setting affects the quantities of ingredients displayed on the shopping lists.
+**U4.2 Target Serving Number** - User has option to set the default number of people they cook for. This setting affects the quantities of ingredients displayed on the shopping lists.
 
-**U3.3 Shopping Interval** - User can define how long they typically go between grocery shopping trips. This setting will affect how far in advance the app looks to generate the shopping list. 
+**U4.3 Shopping Interval** - User can define how long they typically go between grocery shopping trips. This setting will affect how far in advance the app looks to generate the shopping list. 
 
-**U3.4 Recipe Repeat Interval:** User defines the minimum number of days required between repetitions of the same recipe by the recommendation system.
+**U4.4 Recipe Repeat Interval:** User defines the minimum number of days required between repetitions of the same recipe by the recommendation system.
 
-### U4 - Upload New Recipes
+### U5 - Upload New Recipes
 The user has the ability to add recipes of their own. Uploaded recipes can be private or public, as chosen by the user. In order for the recipe to be public the user must input the measurements of each ingredient, the equipment needed and estimated preparation time using a form so that the recipe is in a format that can be added to the database.
 
-**U4.1 Upload Recipe** - User can define a new recipe. They are required to select the ingredients needed and provide the quantity of each, the equipment needed, the directions on how to cook it and the estimated time to complete the meal.
+**U5.1 Upload Recipe** - User can define a new recipe. They are required to select the ingredients needed and provide the quantity of each, the equipment needed, the directions on how to cook it and the estimated time to complete the meal.
 
-**U4.2 Privacy** - User can choose to make uploaded recipes public or private. In order to make the recipe public, the user must also upload a photo of the prepared meal. 
+**U5.2 Privacy** - User can choose to make uploaded recipes public or private. In order to make the recipe public, the user must also upload a photo of the prepared meal. 
 
 ## S - Search
 Features allowing users to easily search our database and view the recipes.
