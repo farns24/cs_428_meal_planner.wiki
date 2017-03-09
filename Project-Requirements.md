@@ -110,9 +110,9 @@ The application generates a grocery shopping list. This can be done by the user 
 
 **P2.3 Clear Shopping List** - From the Shopping List view, users can mark a shopping list as complete which deletes the list.
 
-**P2.4 Generate Shopping List from Calendar** - User can select days from their Meal Planning Calendar (P1) to generate a shopping list. This takes into account the user's settings for Target Serving Number (U3.2). 
+**P2.4 Generate Shopping List from Calendar** - User can select days from their Meal Planning Calendar (P1) to generate a shopping list. This takes into account the user's settings for Target Serving Number (U4.2). 
 
-**P2.5 Automatic Shopping Lists** - The application uses the user's setting for Shopping Interval (U3.3) and automatically generates the shopping list for all meals saved in the Meal Planning Calendar (P1). 
+_**P2.5 Automatic Shopping Lists**_ - The application uses the user's setting for Shopping Interval (U4.3) and Target Serving Number (U4.2) and automatically generates the shopping list for all meals saved in the Meal Planning Calendar (P1). 
 
 _**P2.6 Download Shopping List**_ - Download the shopping list for offline viewing in the app.
 
@@ -121,7 +121,7 @@ Features that enable the recommendation system.
 ### A1 - Recommend Meals to User
 The application will use the user preferences as defined above in combination with other user settings to automatically recommend meals for the user for up to four weeks in the future. The user will have the option of rejecting each proposed meal and be able to rearrange the schedule of the meals as they see fit.
 
-**A1.1 Automatic Recommendations** - The app fills the user's calendar with recipes that fit with the user's preferences (U1) for four weeks in advance. The system uses the user's Recipe Repeat Interval (U3.4) to make sure recipes are repeated according to the user's liking.
+**A1.1 Automatic Recommendations** - The app fills the user's calendar with recipes that fit with the user's preferences (U2) for four weeks in advance. The system uses the user's Recipe Repeat Interval (U4.4) to make sure recipes are repeated according to the user's liking.
 
 **A1.2 Reject Recommendations** - Recommended recipes are displayed on the user's Meal Planning Calendar (P1). When viewing the meals planned for a specific day, either in the One Week View (P1.2) or in the Day Modal (P1.3), the user can choose to reject the planned recipe for that day or permanently. The rejected recipe will then be removed from the calendar and, if rejected permanently, will be marked so that it will not be recommended for that user again in the future. The user can choose a recipe or let the system recommend a new recipe to fill the spot on the calendar. 
 
