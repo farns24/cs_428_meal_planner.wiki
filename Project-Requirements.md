@@ -42,11 +42,11 @@ The user will be able to manage settings for their account. Basic settings avail
 
 **U4.1 Meals Each Day** - User can choose for which meals they would like to have recommendations on each day. Options are breakfast, lunch and dinner.
 
-**U4.2 Target Serving Number** - User has option to set the default number of people they cook for. This setting affects the quantities of ingredients displayed on the shopping lists.
+**U4.2 Recipe Repeat Interval:** User defines the minimum number of days required between repetitions of the same recipe by the recommendation system.
 
-**U4.3 Shopping Interval** - User can define how long they typically go between grocery shopping trips. This setting will affect how far in advance the app looks to generate the shopping list. 
+_**U4.3 Target Serving Number**_ - User has option to set the default number of people they cook for. This setting affects the quantities of ingredients displayed on the shopping lists.
 
-**U4.4 Recipe Repeat Interval:** User defines the minimum number of days required between repetitions of the same recipe by the recommendation system.
+_**U4.4 Shopping Interval**_ - User can define how long they typically go between grocery shopping trips. This setting will affect how far in advance the app looks to generate the shopping list. 
 
 ### U5 - Upload New Recipes
 The user has the ability to add recipes of their own. Uploaded recipes can be private or public, as chosen by the user. In order for the recipe to be public the user must input the measurements of each ingredient, the equipment needed and estimated preparation time using a form so that the recipe is in a format that can be added to the database.
