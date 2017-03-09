@@ -15,7 +15,7 @@ Features to register for and modify accounts with Food Forecast. Accounts allow 
 
 **U1.2 Sign In** - Allows users to sign in to the service and begin a session.
 
-**U1.3 Log Out** - Allows users to end their current session.
+**U1.3 Sign Out** - Allows users to end their current session.
 
 ### U2 - User Preferences
 User will be able to save their preferences of ingredients to their account. The preferences that the user can save are allergy information or ingredients that they do not generally eat and the equipment that they own. This will help save the user time as they do not need to re-enter these preferences that are not likely to change frequently every time that they use the application. 
